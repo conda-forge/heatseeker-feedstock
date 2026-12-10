@@ -1,5 +1,5 @@
 context:
-  version: "1.10.1"
+  version: "1.11.0"
 
 package:
   name: heatseeker
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/rschmitt/heatseeker/archive/v${{ version }}.tar.gz
-  sha256: 79c6bdcb19c68a958ff368d3c20c9ec108d5e975736b8334cad04d383d96c7d1
+  sha256: a48aab7389d3d3c271802fdca5ac4fe9fc758b543e3a0cf788cb654d67a4a34e
 
 build:
   number: 0
